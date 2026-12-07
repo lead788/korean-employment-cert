@@ -1,0 +1,52 @@
+{
+  "name": "korean-employment-cert",
+  "version": "1.0.0",
+  "description": "본인 승인 후 고용보험 기반 재직·고용 이력을 조회하는 Node.js 라이브러리 | Look up Korean employment history after the person approves on their phone.",
+  "keywords": [
+    "korean",
+    "korea",
+    "employment-history",
+    "employment-certificate",
+    "income",
+    "고용이력",
+    "재직이력조회",
+    "재직증명",
+    "경력조회",
+    "간편인증",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_employment?utm_source=npm&utm_medium=lib&utm_campaign=korean-employment-cert",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-employment-cert.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-employment-cert/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
