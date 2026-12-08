@@ -1,6 +1,6 @@
 {
   "name": "korean-employment-cert",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "본인 승인 후 고용보험 기반 재직·고용 이력을 조회하는 Node.js 라이브러리 | Look up Korean employment history after the person approves on their phone.",
   "keywords": [
     "korean",
